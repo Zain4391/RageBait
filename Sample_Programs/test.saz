@@ -1,0 +1,5 @@
+\
+    rageint x = 100;
+    expose("RageBait is ALIVE!");
+    expose(x);
+/

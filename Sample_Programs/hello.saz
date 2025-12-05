@@ -1,0 +1,15 @@
+\
+    ~ My First Rage Bait
+    rageint x = 42;
+
+    expose("Hello from RAGEBAIT!");
+    expose("The answer is:");
+    expose(x);
+
+    trigger (x > 42) \
+        expose("X is BIG!");
+    / drama \
+       expose("X is small!");
+    /
+
+/

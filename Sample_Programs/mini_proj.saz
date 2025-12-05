@@ -1,0 +1,13 @@
+\
+    rageint score = 85;
+    
+    trigger (score >= 90) \
+        expose("Grade: A");
+    / drama \
+        trigger (score >= 80) \
+            expose("Grade: B");
+        / drama \
+            expose("Grade: C");
+        /
+    /
+/

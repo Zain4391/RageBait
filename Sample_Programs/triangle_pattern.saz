@@ -1,0 +1,19 @@
+\
+    ~ Triangle Pattern with Nested Loops
+    ~ Prints numbers in triangle shape
+    
+    expose("=== Number Triangle ===");
+    
+    rageint rows = 5;
+    rageint i = 1;
+    
+    doomloop (i = 1; i <= rows; i = i + 1) \
+        rageint j = 1;
+        doomloop (j = 1; j <= i; j = j + 1) \
+            expose(j);
+        /
+        expose("--- Row Complete ---");
+    /
+    
+    expose("=== Triangle Done ===");
+/

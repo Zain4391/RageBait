@@ -1,0 +1,33 @@
+\
+    ~ Grid Pattern Generator
+    ~ Creates a grid using triple nested loops
+    
+    expose("=== Grid Pattern Generator ===");
+    
+    rageint size = 3;
+    rageint layer = 1;
+    
+    ~ Outer loop: layers
+    doomloop (layer = 1; layer <= 2; layer = layer + 1) \
+        expose("--- Layer ---");
+        expose(layer);
+        
+        rageint row = 1;
+        ~ Middle loop: rows
+        doomloop (row = 1; row <= size; row = row + 1) \
+            expose("Row:");
+            expose(row);
+            
+            rageint col = 1;
+            ~ Inner loop: columns
+            doomloop (col = 1; col <= size; col = col + 1) \
+                rageint value = (layer * 100) + (row * 10) + col;
+                expose(value);
+            /
+            
+            expose("---");
+        /
+    /
+    
+    expose("=== Grid Complete ===");
+/

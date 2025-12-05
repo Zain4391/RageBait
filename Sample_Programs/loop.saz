@@ -1,0 +1,9 @@
+\
+    expose("Countdown to RAGE!");
+    
+    doomloop (rageint i = 10; i > 0; i = i - 1) \
+        expose(i);
+    /
+    
+    expose("EXPLODE!!!");
+/

@@ -1,0 +1,18 @@
+\
+    ~ Multiplication Table using Nested Loops
+    ~ Prints a 5x5 multiplication table
+    
+    expose("=== Multiplication Table ===");
+    
+    rageint i = 1;
+    doomloop (i = 1; i <= 5; i = i + 1) \
+        rageint j = 1;
+        doomloop (j = 1; j <= 5; j = j + 1) \
+            rageint result = i * j;
+            expose(result);
+        /
+        expose("---");
+    /
+    
+    expose("=== Table Complete ===");
+/
